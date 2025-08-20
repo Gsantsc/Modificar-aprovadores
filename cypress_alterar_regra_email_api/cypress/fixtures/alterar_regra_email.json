@@ -1,0 +1,11 @@
+{
+  "codigo_regra": 101,
+  "sigla_cliente": "EXP",
+  "enviar_email": true,
+  "ativo": true,
+  "email_aprovador": "joao.aprovador@cliente.com.br",
+  "emails_solicit_aprov": [
+    "maria.solicitante@cliente.com.br",
+    "jose.solicitante@cliente.com.br"
+  ]
+}
